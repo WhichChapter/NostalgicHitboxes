@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "nostalgichitboxes",
+  "version": "${version}",
+  "name": "Nostalgic Hitboxes",
+  "description": "Restores classic horizontal melee reach checks for vanilla melee attack goals.",
+  "environment": "*",
+  "mixins": ["nostalgichitboxes.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.4",
+    "java": ">=25"
+  }
+}
