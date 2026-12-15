@@ -18,14 +18,10 @@ dependencies {
     minecraft "com.mojang:minecraft:${minecraft_version}"
     // Minecraft 26.x is unobfuscated, so Loader is a normal implementation dependency.
     implementation "net.fabricmc:fabric-loader:${loader_version}"
-    compileOnly "net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7"
-    annotationProcessor "net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7"
-}
 
-loom {
-    mixin {
-        defaultRefmapName = 'nostalgichitboxes.refmap.json'
-    }
+    // Mixin annotations are needed to compile the source. Do not run the legacy
+    // Mixin annotation processor: it expects obfuscation mappings that 26.x lacks.
+    compileOnly "net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7"
 }
 
 java {
